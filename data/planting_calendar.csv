@@ -1,0 +1,31 @@
+crop,region,season,window_start,window_end,optimal_start,optimal_end,days_to_harvest,notes
+rice,Maharashtra,Kharif,06-01,07-31,06-15,07-10,120,Transplant after first monsoon showers
+rice,Punjab,Kharif,05-25,07-15,06-10,06-30,130,Avoid transplanting before mid-June to save groundwater
+rice,Karnataka,Kharif,06-15,08-15,07-01,07-25,125,Raise nursery 25-30 days before transplanting
+rice,West Bengal,Kharif,06-01,08-15,06-20,07-20,125,Transplant once fields hold standing water
+rice,West Bengal,Rabi,11-15,01-31,12-01,12-31,140,Boro rice; protect nursery from cold nights
+wheat,Punjab,Rabi,10-25,12-15,11-01,11-20,145,Sow after paddy harvest once soil moisture is right
+wheat,Uttar Pradesh,Rabi,10-25,01-10,11-05,11-30,140,Late sowing beyond December reduces yield
+wheat,Maharashtra,Rabi,10-15,12-10,11-01,11-25,115,Give first irrigation at crown root stage
+maize,Maharashtra,Kharif,06-10,07-31,06-20,07-15,100,Sow on ridges to avoid waterlogging
+maize,Punjab,Kharif,05-20,07-10,06-01,06-25,95,Ensure good drainage in heavy soils
+maize,Karnataka,Kharif,06-01,07-31,06-15,07-10,100,Sow after soil is wetted by early rains
+maize,Karnataka,Rabi,10-01,11-30,10-15,11-10,110,Irrigate at tasseling and silking
+maize,Uttar Pradesh,Kharif,06-15,07-31,06-25,07-15,95,Sow with onset of monsoon
+maize,Uttar Pradesh,Zaid,02-15,03-31,02-25,03-15,90,Needs assured irrigation in summer
+cotton,Maharashtra,Kharif,05-25,07-15,06-10,06-30,170,Sow after 75-100 mm of monsoon rain
+cotton,Punjab,Kharif,04-15,05-31,04-25,05-15,175,Pre-sowing irrigation helps germination
+cotton,Karnataka,Kharif,06-01,07-31,06-15,07-10,165,Maintain wider spacing in black soils
+soybean,Maharashtra,Kharif,06-15,07-20,06-20,07-05,100,Sow only after 100 mm of rainfall
+soybean,Karnataka,Kharif,06-10,07-15,06-20,07-05,95,Treat seed with rhizobium culture
+groundnut,Maharashtra,Kharif,06-10,07-20,06-20,07-10,115,Prefer light well-drained soils
+groundnut,Karnataka,Kharif,06-01,07-15,06-15,07-05,110,Apply gypsum at flowering
+groundnut,West Bengal,Zaid,02-01,03-15,02-10,02-28,120,Irrigate lightly at pegging stage
+tomato,Maharashtra,Kharif,06-01,07-31,06-15,07-15,90,Transplant 4-week-old seedlings
+tomato,Maharashtra,Rabi,10-01,11-30,10-15,11-15,95,Stake plants to reduce fruit rot
+tomato,Karnataka,Rabi,10-01,12-15,10-20,11-20,95,Mulch to conserve soil moisture
+tomato,Karnataka,Zaid,01-15,03-15,02-01,02-28,90,Provide shade nets during peak heat
+tomato,Uttar Pradesh,Rabi,09-15,11-15,10-01,10-31,100,Protect young plants from early frost
+onion,Maharashtra,Kharif,06-01,07-15,06-15,07-05,110,Transplant on raised beds
+onion,Maharashtra,Rabi,10-15,12-31,11-01,11-30,120,Stop irrigation 2 weeks before harvest
+onion,Karnataka,Kharif,05-15,06-30,06-01,06-20,110,Avoid waterlogging during bulb formation
