@@ -1,0 +1,90 @@
+[
+  {
+    "id": "UC1",
+    "title": "One-shot complete request",
+    "type": "use_case",
+    "turns": ["I want to plant rice in Punjab from 15 June to 31 July"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "rice", "region": "Punjab"},
+      "must_contain": ["1. Kharif season", "Best (optimal): 15 Jun 2027 – 30 Jun 2027", "Also acceptable: 1 Jul 2027 – 15 Jul 2027", "Estimated harvest"]
+    }
+  },
+  {
+    "id": "UC2",
+    "title": "Slot filling across turns (crop -> region -> dates)",
+    "type": "use_case",
+    "turns": ["I want to plant maize", "Karnataka", "20 June to 15 July"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "maize", "region": "Karnataka"},
+      "must_contain": ["In which region", "When are you available to plant maize in Karnataka", "Best (optimal): 20 Jun 2027"]
+    }
+  },
+  {
+    "id": "UC3",
+    "title": "Correction after a suggestion",
+    "type": "use_case",
+    "turns": ["rice in Punjab from 15 June to 31 July", "actually make it Maharashtra"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "rice", "region": "Maharashtra"},
+      "must_contain": ["Updated region: Punjab → Maharashtra", "rice** in **Maharashtra", "Best (optimal): 15 Jun 2027 – 10 Jul 2027"]
+    }
+  },
+  {
+    "id": "UC4",
+    "title": "No overlap -> alternatives (next window + other crops)",
+    "type": "use_case",
+    "turns": ["I want to grow wheat in Maharashtra from 1 June to 30 June"],
+    "expected": {
+      "final_action": "ALTERNATIVES",
+      "slots": {"crop": "wheat", "region": "Maharashtra"},
+      "must_contain": ["do not overlap", "Next optimal window", "1 Nov 2027", "Other crops that fit your dates"]
+    }
+  },
+  {
+    "id": "UC5",
+    "title": "Contextual follow-ups (harvest, why) without repeating crop/region",
+    "type": "use_case",
+    "turns": ["soybean in Maharashtra from 15 June to 15 July", "when will I harvest?", "why?"],
+    "expected": {
+      "final_action": "ANSWER_FOLLOWUP",
+      "slots": {"crop": "soybean", "region": "Maharashtra"},
+      "must_contain": ["expect to harvest around 28 Sep 2027", "I picked", "optimal** Kharif window for soybean in Maharashtra"]
+    }
+  },
+  {
+    "id": "N1",
+    "title": "Unknown crop, then a typo that is confirmed",
+    "type": "negative",
+    "turns": ["I want to grow mango in Punjab", "how about wheet", "yes", "1 November to 20 November"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "wheat", "region": "Punjab"},
+      "must_contain": ["'mango' is not in the sample calendar", "Did you mean **wheat**", "Rabi season"]
+    }
+  },
+  {
+    "id": "N2",
+    "title": "Invalid date and past date re-ask dates, keep crop/region",
+    "type": "negative",
+    "turns": ["rice in West Bengal", "31 June to 15 July", "1 June 2025 to 30 June 2025", "20 June to 10 July"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "rice", "region": "West Bengal"},
+      "must_contain": ["does not exist", "in the past", "Please give your planting dates again", "Best (optimal): 20 Jun 2027"]
+    }
+  },
+  {
+    "id": "N3",
+    "title": "Out-of-scope and empty input fall back, slots kept",
+    "type": "negative",
+    "turns": ["onion in Karnataka", "tell me a joke", "", "1 June to 20 June"],
+    "expected": {
+      "final_action": "SUGGEST",
+      "slots": {"crop": "onion", "region": "Karnataka"},
+      "must_contain": ["only help with planting dates", "Your details so far are kept", "I didn't catch that", "onion** in **Karnataka"]
+    }
+  }
+]

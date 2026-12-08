@@ -1,0 +1,22 @@
+[
+  {"text": "I want to plant rice in Punjab from 15 June to 31 July", "crop": "rice", "region": "Punjab", "start": "2027-06-15", "end": "2027-07-31"},
+  {"text": "paddy in west bengal between 20 Jun and 10 Jul", "crop": "rice", "region": "West Bengal", "start": "2027-06-20", "end": "2027-07-10"},
+  {"text": "Can I sow corn in Karnataka from 1st June till 20th July?", "crop": "maize", "region": "Karnataka", "start": "2027-06-01", "end": "2027-07-20"},
+  {"text": "wheat, UP, 2027-11-01 to 2027-11-30", "crop": "wheat", "region": "Uttar Pradesh", "start": "2027-11-01", "end": "2027-11-30"},
+  {"text": "I farm near Bengaluru and want to grow tomatoes", "crop": "tomato", "region": "Karnataka", "start": null, "end": null},
+  {"text": "grow wheet in Punjab from 1 Nov to 20 Nov", "crop": "wheat", "region": "Punjab", "start": "2027-11-01", "end": "2027-11-20"},
+  {"text": "soyabean in maharastra", "crop": "soybean", "region": "Maharashtra", "start": null, "end": null},
+  {"text": "cotton in Maharashtra 10/06/2027 - 30/06/2027", "crop": "cotton", "region": "Maharashtra", "start": "2027-06-10", "end": "2027-06-30"},
+  {"text": "groundnut", "crop": "groundnut", "region": null, "start": null, "end": null},
+  {"text": "peanuts in Karnataka in June", "crop": "groundnut", "region": "Karnataka", "start": "2027-06-01", "end": "2027-06-30"},
+  {"text": "onion in Maharashtra from 15 October to 30 November", "crop": "onion", "region": "Maharashtra", "start": "2027-10-15", "end": "2027-11-30"},
+  {"text": "I'd like to plant maize in Uttar Pradesh during the next 10 days", "crop": "maize", "region": "Uttar Pradesh", "start": "2026-12-06", "end": "2026-12-15"},
+  {"text": "rice in West Bengal from 20 Dec to 10 Jan", "crop": "rice", "region": "West Bengal", "start": "2026-12-20", "end": "2027-01-10"},
+  {"text": "June 15 - July 30 for soybean in Karnataka", "crop": "soybean", "region": "Karnataka", "start": "2027-06-15", "end": "2027-07-30"},
+  {"text": "Punjab", "crop": null, "region": "Punjab", "start": null, "end": null},
+  {"text": "from 10 June", "crop": null, "region": null, "start": "2027-06-10", "end": null},
+  {"text": "tomato in karnataka, 10 to 20 June", "crop": "tomato", "region": "Karnataka", "start": "2027-06-10", "end": "2027-06-20"},
+  {"text": "I want to grow mango in Punjab", "crop": null, "region": "Punjab", "start": null, "end": null},
+  {"text": "my farm is in WB and I grow paddy, available next month", "crop": "rice", "region": "West Bengal", "start": "2027-01-01", "end": "2027-01-31"},
+  {"text": "groundnut in Kolkata from feb 5 to feb 25", "crop": "groundnut", "region": "West Bengal", "start": "2027-02-05", "end": "2027-02-25"}
+]
